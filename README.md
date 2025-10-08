@@ -1,6 +1,6 @@
 # 🧠 Sobre mí
 
-¡Hola! Soy Javier, desarrollador de software con mentalidad crítica, espíritu filosófico y hambre insaciable por entender cómo y por qué funcionan (o fallan) las cosas.  
+Desarrollador de software con mentalidad crítica, espíritu filosófico y hambre insaciable por entender cómo y por qué funcionan (o fallan) las cosas.  
 
 No me interesa escribir solo código que funcione. Me obsesiona escribir **código que tenga sentido**, que sea mantenible, elegante y que aporte valor real. Me motiva tanto resolver problemas técnicos complejos como detectar errores de concepto antes de que se conviertan en bugs de producción.  
 
