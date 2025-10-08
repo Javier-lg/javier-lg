@@ -28,16 +28,10 @@ No me interesa escribir solo código que funcione. Me obsesiona escribir **códi
 
 ---
 
-## Experiencia
-
-Más que años, cuento los problemas que resolví y lo que aprendí de ellos.  
-Construí desde cero, escalé sistemas vivos, optimicé procesos rotos y ayudé a equipos a salir del caos.
-
----
 
 ## Qué busco
 
-Proyectos con impacto real, equipos hambrientos de mejora y espacios donde la calidad no sea una opción, sino un estándar.
+Proyectos con impacto real, equipos hambrientos de mejora y espacios donde la calidad sea un estándar.
 
 ---
 
