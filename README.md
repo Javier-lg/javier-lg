@@ -1,41 +1,10 @@
-# 🧠 Sobre mí
+Buenas, soy Javier 👋
+Soy desarrollador de software en Salta y estudio Ciencia de Datos.
 
-Desarrollador de software con mentalidad crítica, espíritu filosófico y hambre insaciable por entender cómo y por qué funcionan (o fallan) las cosas.  
+🐺 Según por dónde andes en internet, me podés encontrar como Muad'Dib, Mithrandir, lobo.gelido_ o isildurs.heir. Me gusta usar alias que remiten a figuras e historias que me inspiran.
 
-No me interesa escribir solo código que funcione. Me obsesiona escribir **código que tenga sentido**, que sea mantenible, elegante y que aporte valor real. Me motiva tanto resolver problemas técnicos complejos como detectar errores de concepto antes de que se conviertan en bugs de producción.  
+Mi fuerte es formular soluciones. Me gusta agarrar un problema medio enredado, hacer las preguntas incómodas y encontrar una forma clara de resolverlo. Disfruto tanto el análisis como la ejecución: darle vueltas a una idea, sentarme a programarla y ver qué pasa cuando alguien la usa de verdad.
 
----
+Antes de elegir una arquitectura, quiero entender qué problema estamos resolviendo. Si una regla empieza a juntar excepciones, vuelvo a la pregunta original. A veces el bug ya estaba en cómo entendimos el problema. Y si alguien vuelve a mi código dentro de seis meses, quiero que pueda entender por qué tomé una decisión. Ese alguien bien podría ser yo.
 
-## Habilidades técnicas
-
-- **Lenguajes:** Python · JavaScript · TypeScript · SQL  
-- **Frameworks Frontend:** React · Vanilla JS · HTML5 · CSS3  
-- **Backend:** Django (REST APIs, lógica de negocio, autenticación, ORM, etc.)  
-- **Bases de Datos:** PostgreSQL · SQL puro · ORM de Django  
-- **DevOps / Infraestructura:**  
-  - Despliegues en servidores propios  
-  - Configuración con Nginx  
-  - Migración y mantenimiento de bases de datos  
-  - Gestión de servicios en producción (Linux)
----
-
-## Fortalezas
-
-- 🧠 **Pensamiento crítico:** Rompo supuestos antes de que rompan sistemas.
-- 📚 **Aprendizaje constante:** Documentación y refactor como rutina.
-- 🤝 **Colaboración sin ego:** Feedback con honestidad y crecimiento.
-- 🧩 **Síntesis y claridad:** Menos ruido, más intención.
-
----
-
-
-## Qué busco
-
-Proyectos con impacto real, equipos hambrientos de mejora y espacios donde la calidad sea un estándar.
-
----
-
-## Hablemos
-
-¿Construyendo algo desafiante? ¿Querés charlar sobre código, testing o filosofía del software?  
-**Estoy a un PR de distancia.**
+💻 Mis favoritos para escribir código son SQL, Python y TSX.
